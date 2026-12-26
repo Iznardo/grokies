@@ -1,0 +1,53 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <receiver
+            android:name=".ui.GrokiesWidgetReceiver"
+            android:exported="true"
+            android:label="@string/grokies_widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/grokies_widget_info" />
+        </receiver>
+
+        <!-- Auto-refreshes widget right after app install/update without manual tap -->
+        <receiver
+            android:name=".sync.PackageReplacedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- On-device real-time listener for ai.x.grok.bot notifications & bot avatars -->
+        <service
+            android:name=".notifications.GrokBotNotificationListener"
+            android:exported="true"
+            android:label="@string/grokies_notification_listener_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- Transparent trampoline activity launched via actionStartActivity to avoid BAL blocks -->
+        <activity
+            android:name=".routing.BotRouterActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Hook ready for silent push (FCM) or external trigger -->
+        <receiver
+            android:name=".sync.SilentSyncReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.grokies.widget.ACTION_SILENT_SYNC" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

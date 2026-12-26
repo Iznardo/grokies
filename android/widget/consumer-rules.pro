@@ -1,0 +1,8 @@
+-keep class com.grokies.widget.bridge.NativeGrokWidgetCore { *; }
+-keep class com.grokies.widget.model.** { *; }
+-keep class com.grokies.widget.ui.RefreshActionCallback { *; }
+-keep class com.grokies.widget.ui.GrokiesWidgetReceiver { *; }
+-keep class com.grokies.widget.notifications.GrokBotNotificationListener { *; }
+-keep class com.grokies.widget.sync.FeedSyncWorker { *; }
+-keep class com.grokies.widget.sync.PackageReplacedReceiver { *; }
+-keep class com.grokies.widget.sync.SilentSyncReceiver { *; }

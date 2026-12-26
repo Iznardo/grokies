@@ -1,0 +1,5 @@
+<resources>
+    <string name="grokies_widget_name">Grokies</string>
+    <string name="grokies_widget_description">Mensajes de tus Grokies más recientes</string>
+    <string name="grokies_notification_listener_label">Grokies</string>
+</resources>
