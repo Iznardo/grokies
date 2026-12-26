@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "generated_at": 1766663100,
+  "source": "grokies-fixture",
+  "bots": [
+    {
+      "id": "nova",
+      "name": "nova",
+      "avatar_shape": "triangle",
+      "avatar_color": "orange",
+      "status": "working",
+      "summary": "Check-in reminder added to your calendar for 18:30.",
+      "updated_at": 1766663040,
+      "progress": 68,
+      "deep_link": "grokbot://app/v1/prompt?id=nova"
+    },
+    {
+      "id": "pulse",
+      "name": "pulse · Digest",
+      "avatar_shape": "hexagon",
+      "avatar_color": "coral",
+      "status": "awaiting_user",
+      "summary": "Weekly summary draft is ready for your quick review.",
+      "updated_at": 1766662800,
+      "deep_link": "grokbot://app/v1/prompt?id=pulse"
+    },
+    {
+      "id": "atlas",
+      "name": "atlas",
+      "avatar_shape": "droplet",
+      "avatar_color": "brown",
+      "status": "done",
+      "summary": "No new matches found in the last 24 hours.",
+      "updated_at": 1766662200,
+      "deep_link": "grokbot://app/v1/prompt?id=atlas"
+    },
+    {
+      "id": "watchie",
+      "name": "watchie",
+      "avatar_shape": "diamond",
+      "avatar_color": "sky",
+      "status": "error",
+      "summary": "Staging health check timed out after 3 retries.",
+      "updated_at": 1766661900,
+      "deep_link": "grokbot://app/v1/prompt?id=watchie"
+    },
+    {
+      "id": "briefy",
+      "name": "briefy",
+      "avatar_shape": "blob",
+      "avatar_color": "mint",
+      "status": "idle",
+      "summary": "Morning briefing scheduled for 08:00.",
+      "updated_at": 1766655900,
+      "deep_link": "grokbot://app/v1/prompt?id=briefy"
+    },
+    {
+      "id": "caly",
+      "name": "caly",
+      "avatar_shape": "pill",
+      "avatar_color": "violet",
+      "status": "idle",
+      "summary": "No schedule conflicts over the next 24 hours.",
+      "updated_at": 1766648700,
+      "deep_link": "grokbot://app/v1/prompt?id=caly"
+    }
+  ]
+}

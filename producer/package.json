@@ -1,0 +1,12 @@
+{
+  "name": "grokies-feed-producer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "grokies-feed": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/producer.test.js"
+  }
+}

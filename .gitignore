@@ -1,0 +1,23 @@
+# Rust
+/core/target/
+
+# Android / Gradle
+/android/.gradle/
+/android/.idea/
+/android/.kotlin/
+/android/local.properties
+/android/build/
+/android/*/build/
+/android/widget/src/main/jniLibs/
+*.iml
+
+# Worker / Producer / Promo
+/worker/node_modules/
+/worker/.wrangler/
+/producer/node_modules/
+/promo/node_modules/
+.grokies-state.json
+*.grokies-state.json
+
+# OS
+.DS_Store

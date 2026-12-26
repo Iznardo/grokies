@@ -1,0 +1,4 @@
+<resources>
+    <!-- Keep in sync with the background color in GrokiesUi.kt -->
+    <color name="grokies_background">#111214</color>
+</resources>
