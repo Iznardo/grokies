@@ -8,6 +8,23 @@
   Bring your Grok Bot assistants to your Android home screen with a clean, translucent Glance widget backed by a shared Rust core.
 </p>
 
+<p align="center">
+  <a href="https://github.com/Iznardo/grokies/releases/latest"><strong>Download APK (v0.1.0)</strong></a>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/screenshots/home.png" width="260" alt="Grokies Android Home Screen Widget"></td>
+    <td align="center"><img src="assets/screenshots/light.png" width="260" alt="Grokies Widget Light Theme"></td>
+    <td align="center"><img src="assets/screenshots/privacy.png" width="260" alt="Grokies Widget Translucent Glass & Privacy Mode"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Home Screen (Translucent Glass)</sub></td>
+    <td align="center"><sub>Light Theme</sub></td>
+    <td align="center"><sub>Privacy Mode</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## Highlights
