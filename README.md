@@ -9,6 +9,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Iznardo/grokies/releases/latest"><img src="https://img.shields.io/github/v/release/Iznardo/grokies?style=flat-square&color=129963&label=release" alt="Latest release"></a>
+  <a href="https://github.com/Iznardo/grokies/releases"><img src="https://img.shields.io/github/downloads/Iznardo/grokies/total?style=flat-square&color=129963&label=downloads" alt="Total downloads"></a>
+  <a href="https://github.com/Iznardo/grokies/stargazers"><img src="https://img.shields.io/github/stars/Iznardo/grokies?style=flat-square&color=2b3137" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/badge/Core-Rust_JNI-1f2328?style=flat-square&logo=rust&logoColor=white" alt="Rust JNI Core">
+</p>
+
+<p align="center">
   <a href="https://github.com/Iznardo/grokies/releases/latest"><strong>Download APK (v0.1.0)</strong></a>
 </p>
 
